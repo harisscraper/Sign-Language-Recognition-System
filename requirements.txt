@@ -1,0 +1,36 @@
+# ── Sign Language Recognition System ──────────────────────────────────────────
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Python version: 3.10 or 3.11 recommended (3.12 may have issues with pyaudio)
+# Platform: Windows 10/11, macOS 12+, Ubuntu 20.04+
+
+# ── Core computer vision ───────────────────────────────────────────────────────
+mediapipe>=0.10.30
+opencv-python>=4.8.0
+
+# ── Machine learning ───────────────────────────────────────────────────────────
+tensorflow>=2.13.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ── Text-to-speech ────────────────────────────────────────────────────────────
+pyttsx3>=2.90
+
+# ── Speech-to-text ────────────────────────────────────────────────────────────
+SpeechRecognition>=3.10.0
+# PyAudio is required by SpeechRecognition for microphone input.
+# Windows:  pip install pipwin && pipwin install pyaudio
+# macOS:    brew install portaudio && pip install pyaudio
+# Linux:    sudo apt install python3-pyaudio
+pyaudio>=0.2.13
+
+# ── Image handling (sign reference cards) ─────────────────────────────────────
+Pillow>=9.5.0
+
+# ── HTTP requests (sign image fetching) ───────────────────────────────────────
+requests>=2.31.0
